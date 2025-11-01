@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    outline: none;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+:root {
+    --main-color: #006fe0;
+    --background-color: #ffffff;
+    --light-bg: #f5f5f5af;
+    --one-color: #d2e1ee;
+}
+
+/* Navigation */
+
+nav {
+    background-color: var(--background-color);
+    box-shadow: 1px 1px 10px rgb(218, 218, 218);
+    height: 70px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 5rem;
+}
+
+.navbar .two-list ul {
+    display: flex;
+    list-style: none;
+    gap: 3.5rem;
+}
+
+.navbar .two-list li {
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .two-list li:hover {
+    color: #006fe0;
+    transition: .5s ease;
+}
+
+.navbar .two-list :nth-child(3) {
+    background-color: var(--main-color);
+    padding: .5rem 1rem;
+    color: var(--background-color);
+    border-radius: .5rem;
+}
+
+.navbar .two-list :nth-child(3):hover {
+    background-color: #0052a5;
+    color: var(--background-color);
+    transition: .5s ease;
+}
+
+.navbar .two-list .menu-icon {
+    font-size: 2rem;
+    color: #006fe0;
+    display: flex;
+    align-items: center;
+    display: none;
+}
+
+/* Hero Setion */
+
+.main-sec {
+    background-color: var(--background-color);
+    height: 92vh;
+    max-width: 1280px;
+    margin: auto;
+}
+
+.hero-section { 
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 90%;
+    width: 100%;
+}
+
+.hero-section .all-parts {
+    font-size: 20px;
+}
+
+.hero-section .all-parts .main-text {
+    font-size: 2.8rem;
+    letter-spacing: .1rem;
+    margin-bottom: 1rem;
+    
+}
+
+.hero-section .all-parts .paragraph {
+    font-size: 1em;
+    color: #363636;
+    margin-bottom: 1rem;
+}
+
+.hero-section .all-parts .btn button {
+    background-color: transparent;
+    border: none;
+    font-size: 1em;
+    background-color: var(--main-color);
+    padding: .5rem 1rem;
+    color: var(--background-color);
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.hero-section .all-parts .btn button:hover {
+    background-color: #0052a5;
+    color: var(--background-color);
+    transition: .5s ease;
+}
+
+.hero-section .all-parts .btn :nth-child(2) {
+    background-color: transparent;
+    color: #000;
+    border: 1px solid black;
+    cursor: pointer;
+    border-radius: .5rem;
+    font-size: 1em;
+    margin: 0 1rem;
+}
+
+.hero-section .all-parts .btn :nth-child(2):hover {
+    background-color: transparent;
+    color: #000000;
+    transition: .5s ease;
+}
+
+/* Cardss */
+
+.card-sec {
+    background-color: var(--light-bg);
+    height: 80vh;
+    font-size: 20px;
+}
+
+.card-sec .all-cards {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 80vh;
+}
+
+.card-sec .all-cards .card-one {
+    background-color: #ffffff;
+    height: 55vh;
+    width: 18rem;
+    cursor: pointer;
+    border-radius: .5rem;
+    box-shadow: 7px 7px 12px -10px rgba(70, 70, 70, 0.9);
+}
+
+.card-sec .all-cards .card-one:hover{
+    transform: scale(1.1);
+    transition: 1s ease;
+}
+
+.card-sec .all-cards .card-one img {
+   border-top-left-radius: .5rem;
+   border-top-right-radius: .5rem;
+}
+
+.card-sec .all-cards .card-one .content h1 {
+    font-size: 1em;
+    padding: 1rem 1.7rem;
+}
+
+.card-sec .all-cards .card-one .content p {
+    padding: .1rem 1.8rem;
+    font-size: .8em;
+
+}
+
+/* Hero Setion */
+
+.main-sec {
+    background-color: var(--background-color);
+    height: 92vh;
+    max-width: 1280px;
+    margin: auto;
+}
+
+.hero-3rd-section { 
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 90%;
+    width: 100%;
+}
+
+.hero-3rd-section .all-parts {
+    font-size: 20px;
+}
+
+.hero-3rd-section .all-parts .main-text {
+    font-size: 2.8rem;
+    letter-spacing: .1rem;
+    margin-bottom: 1rem;
+    
+}
+
+.hero-3rd-section .all-parts .paragraph {
+    font-size: 1em;
+    color: #363636;
+    margin-bottom: 1rem;
+}
+
+.hero-3rd-section .all-parts .btn button {
+    background-color: transparent;
+    border: none;
+    font-size: 1em;
+    background-color: var(--main-color);
+    padding: .5rem 1rem;
+    color: var(--background-color);
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.hero-3rd-section .all-parts .btn button:hover {
+    background-color: #0052a5;
+    color: var(--background-color);
+    transition: .5s ease;
+}
+
+.hero-3rd-section .all-parts .btn :nth-child(2) {
+    background-color: transparent;
+    color: #000;
+    border: 1px solid black;
+    cursor: pointer;
+    border-radius: .5rem;
+    font-size: 1em;
+    margin: 0 1rem;
+}
+
+.hero-3rd-section .all-parts .btn :nth-child(2):hover {
+    background-color: transparent;
+    color: #000000;
+    transition: .5s ease;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: var(--background-color);
+    box-shadow: 1px -5px 10px rgb(218, 218, 218);
+    height: 70px;
+}
+
+.footerbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+footer .footerbar .main-icons {
+    display: flex;
+    margin: auto;
+    position: sticky;
+    gap: 2rem;
+    font-size: 1.7rem;
+    flex-wrap: wrap;
+}
+
+footer .footerbar .main-icons .facebook:hover {
+    color: var(--main-color);
+    transform: scale(1.1);
+    transition: .5s ease;
+    cursor: pointer;
+}
+
+footer .footerbar .main-icons .instagram:hover {
+    color: var(--main-color);
+    transform: scale(1.1);
+    transition: .5s ease;
+    cursor: pointer;
+}
+
+footer .footerbar .main-icons .linkedin:hover {
+    color: var(--main-color);
+    transform: scale(1.1);
+    transition: .5s ease;
+    cursor: pointer;
+}
+
+footer .footerbar .main-icons .github:hover {
+    color: var(--main-color);
+    transform: scale(1.1);
+    transition: .5s ease;
+    cursor: pointer;
+}

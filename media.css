@@ -1,0 +1,162 @@
+@media (max-width: 500px) {
+
+    .navbar {
+        padding: 0 1rem;
+    }
+
+    .navbar .two-list li {
+        display: none;
+    }
+
+    .navbar .two-list .menu-icon {
+        display: flex;
+    }
+}
+
+@media (max-width: 1050px) {
+    .hero-section {
+        display: block;
+        text-align: center;
+    }
+
+    .hero-section .image {
+        margin-top: 4rem;
+    }
+
+    .hero-section .all-parts {
+        margin-top: 5rem;
+    }
+
+       .hero-3rd-section {
+        display: block;
+        text-align: center;
+    }
+
+    .hero-3rd-section .image {
+        margin-top: 4rem;
+    }
+
+    .hero-3rd-section .all-parts {
+        margin-top: 5rem;
+    }
+
+    .card-sec {
+        margin-top: 4rem;
+    }
+
+    footer {
+        margin-top: 10rem;
+    }
+
+
+}
+
+@media (max-width: 400px) {
+    .hero-section .all-parts .main-text {
+        font-size: 1.8em;
+    }
+
+    .hero-section .all-parts .btn button {
+        flex-direction: column;
+    }
+
+     .hero-3rd-section .all-parts .main-text {
+        font-size: 1.8em;
+    }
+
+    .hero-3rd-section .all-parts .btn button {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 300px) {
+
+    .hero-section .all-parts .btn :nth-child(2) {
+        margin-top: 1rem;
+    }
+
+    .hero-section .image {
+        margin-top: 1rem;
+    }
+
+
+    .hero-3rd-section .all-parts .btn :nth-child(2) {
+        margin-top: 1rem;
+    }
+
+    .hero-3rd-section .image {
+        margin-top: 1rem;
+    }
+
+    footer {
+        margin-top: 15rem;
+    }
+}
+
+@media (max-width: 242px) {
+    .hero-section .all-parts .main-text {
+        font-size: 1.5em;
+    }
+
+    .hero-section .all-parts .paragraph {
+        font-size: .8em;
+    }
+
+     .hero-3rd-section .all-parts .main-text {
+        font-size: 1.5em;
+    }
+
+    .hero-3rd-section .all-parts .paragraph {
+        font-size: .8em;
+    }
+
+}
+
+@media (max-width: 950px) {
+    .card-sec {
+        height: 90vh;
+        margin-top: 10rem;
+        
+    }
+}    
+
+    @media (max-width: 927px) {
+    .card-sec {
+        height: 125vh;
+        margin-top: 10rem;
+        
+    }
+
+
+    .card-sec .all-cards {
+      gap: 2rem;
+      position: relative;
+      top: 2.2rem;
+    }
+}
+
+@media (max-width: 863px) {
+    .hero-3rd-section {
+        margin-top: 4rem;
+    }
+
+}
+
+    @media (max-width: 607px) {
+    .card-sec {
+        height: 185vh;
+        margin-top: 10rem;
+        
+    }
+
+    }    
+
+@media (max-width: 671px) {
+    .hero-3rd-section {
+        margin-top: 4rem;
+    }
+}
+
+@media (max-width: 445px) {
+
+} 
